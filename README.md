@@ -10,5 +10,5 @@
 > The map shows the slingshot effect from a nearby planet as the cause for the incident. I crack up at the southern voice of the mascot, but the mood quickly depresses again. I make sure the awareness systems are up then move to the coffee machine, which I try to ration using a pen and paper. I don't have a lot of it left, but it's an effective mood enhancer.
 > ---
 ## 04
-> I slide a technical slab his way with my fuel economy report and a stick with economical credits. He studies the data I presented and after some time, gestures to his robot and whispers something to its sensors.
+> I slide a technical slab his way with my fuel economy report and a stick with economical credits. He studies the data I presented and after some time, gestures to his robot and whispers something to its sensors, and visibly takes the security
 > ---
